@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">
+  <rect width="1200" height="850" fill="#ffffff"/>
+  <!-- Outer Print Frame -->
+  <rect x="20" y="18" width="1160" height="814" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" rx="4"/>
+
+  <!-- Top Exam Header -->
+  <g class="print-header">
+    <line x1="20" y1="74" x2="1180" y2="74" stroke="#0f172a" stroke-width="1.2"/>
+    <rect x="34" y="30" width="44" height="30" rx="5" fill="#0f172a"/>
+    <text x="56" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">26</text>
+    <text x="90" y="47" font-size="19" font-weight="700" fill="#0f172a">北半球理想大陆模式图 × 地质构造手绘框 × 土壤剖面 3合1 默写单</text>
+    <text x="90" y="65" font-size="11.5" fill="#475569">打通气候带、自然带、褶皱断层与 O/A/E/B/C/R 六层土壤核心默写</text>
+    <text x="800" y="50" font-size="12.5" fill="#334155">班级：___________   姓名：___________   日期：______</text>
+  </g>
+
+  <!-- Main Map / Diagram Viewport -->
+  
+  <!-- Left: Classic Gaokao Ideal Continent (0°–90°N) -->
+  <g>
+    <text x="330" y="114" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">① 北半球「理想大陆」气候与自然带分布模式默写图</text>
+    <text x="174" y="136" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">大陆西岸</text>
+    <text x="330" y="136" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">大陆内部</text>
+    <text x="486" y="136" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">大陆东岸</text>
+    <rect x="95" y="145" width="470" height="540" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="95" y1="625.0" x2="565" y2="625.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="659.0" text-anchor="end" font-size="10.5" font-weight="700">0°–10°N</text><line x1="95" y1="565.0" x2="565" y2="565.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="599.0" text-anchor="end" font-size="10.5" font-weight="700">10°–20°N</text><line x1="95" y1="505.0" x2="565" y2="505.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="539.0" text-anchor="end" font-size="10.5" font-weight="700">20°–30°N</text><line x1="95" y1="445.0" x2="565" y2="445.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="479.0" text-anchor="end" font-size="10.5" font-weight="700">30°–40°N</text><line x1="95" y1="325.0" x2="565" y2="325.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="389.0" text-anchor="end" font-size="10.5" font-weight="700">40°–60°N</text><line x1="95" y1="265.0" x2="565" y2="265.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="299.0" text-anchor="end" font-size="10.5" font-weight="700">60°–70°N</text><line x1="95" y1="145.0" x2="565" y2="145.0" stroke="#0f172a" stroke-width="1.0"/><text x="86" y="209.0" text-anchor="end" font-size="10.5" font-weight="700">70°–90°N</text><line x1="252" y1="145" x2="252" y2="685" stroke="#0f172a" stroke-width="1.1" stroke-dasharray="5 3"/><line x1="408" y1="145" x2="408" y2="685" stroke="#0f172a" stroke-width="1.1" stroke-dasharray="5 3"/>
+    <text x="330" y="712" text-anchor="middle" font-size="11.5" fill="#475569">填写：气候类型 + 陆地自然带 + 气压带风带/洋流影响（左侧画寒暖流箭头）</text>
+  </g>
+
+  <!-- Right Top: Blank Geological Fold & Fault Drawing Box -->
+  <g transform="translate(620, 96)">
+    <text x="260" y="18" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">② 地质构造（背斜谷/向斜山 & 地垒/地堑）手绘框</text>
+    <rect x="10" y="32" width="500" height="240" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="260" y1="32" x2="260" y2="272" stroke="#64748b" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="135" y="54" text-anchor="middle" font-size="12" font-weight="700">褶皱与地形倒置（标新老与油气/水）</text>
+    <text x="385" y="54" text-anchor="middle" font-size="12" font-weight="700">断层地垒与地堑（标华山/渭河）</text>
+  </g>
+
+  <!-- Right Bottom: Blank O/A/E/B/C/R Soil Profile Monolith -->
+  <g transform="translate(620, 405)">
+    <text x="260" y="18" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">③ 理想土壤剖面（O/A/E/B/C/R）空白默写柱</text>
+    <rect x="25" y="36" width="170" height="288" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+    <line x1="25" y1="36" x2="195" y2="36" stroke="#0f172a" stroke-width="1.0" stroke-dasharray="4 2"/><text x="215" y="65" font-size="12" fill="#0f172a">O 层：____________（特征：_________________）</text><line x1="25" y1="84" x2="195" y2="84" stroke="#0f172a" stroke-width="1.0" stroke-dasharray="4 2"/><text x="215" y="113" font-size="12" fill="#0f172a">A 层：____________（特征：_________________）</text><line x1="25" y1="132" x2="195" y2="132" stroke="#0f172a" stroke-width="1.0" stroke-dasharray="4 2"/><text x="215" y="161" font-size="12" fill="#0f172a">E 层：____________（特征：_________________）</text><line x1="25" y1="180" x2="195" y2="180" stroke="#0f172a" stroke-width="1.0" stroke-dasharray="4 2"/><text x="215" y="209" font-size="12" fill="#0f172a">B 层：____________（特征：_________________）</text><line x1="25" y1="228" x2="195" y2="228" stroke="#0f172a" stroke-width="1.0" stroke-dasharray="4 2"/><text x="215" y="257" font-size="12" fill="#0f172a">C 层：____________（特征：_________________）</text><line x1="25" y1="276" x2="195" y2="276" stroke="#0f172a" stroke-width="1.0" stroke-dasharray="4 2"/><text x="215" y="305" font-size="12" fill="#0f172a">R 层：____________（特征：_________________）</text>
+  </g>
+
+  <!-- Bottom Student Fill-in Checklist -->
+  <g class="print-footer">
+    <line x1="20" y1="772" x2="1180" y2="772" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="38" y="790" font-size="11" font-weight="700" fill="#64748b" opacity="0">填图任务</text>
+    <text x="38" y="796" font-size="13" fill="#1e293b">□ 在图①完整填出北半球 0°–90°N 大陆西岸/内部/东岸气候与自然带</text><text x="603" y="796" font-size="13" fill="#1e293b">□ 在图①左侧画出中低纬/中高纬寒暖流并说明对气候的增减温湿作用</text><text x="38" y="820" font-size="13" fill="#1e293b">□ 在图②手绘“背斜成谷、向斜成山”及“地垒断块山/地堑谷地”</text><text x="603" y="820" font-size="13" fill="#1e293b">□ 在图③填出 O/A/E/B/C/R 名称并对比东北黑土与广东红壤差异</text>
+    <text x="1164" y="822" text-anchor="end" font-size="10.5" fill="#64748b">GeoLab 高中地理白底打印素材包 · 纯白省墨矢量线稿</text>
+  </g>
+</svg>

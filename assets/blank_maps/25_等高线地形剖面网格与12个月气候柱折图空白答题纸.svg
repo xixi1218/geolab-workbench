@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">
+  <rect width="1200" height="850" fill="#ffffff"/>
+  <!-- Outer Print Frame -->
+  <rect x="20" y="18" width="1160" height="814" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" rx="4"/>
+
+  <!-- Top Exam Header -->
+  <g class="print-header">
+    <line x1="20" y1="74" x2="1180" y2="74" stroke="#0f172a" stroke-width="1.2"/>
+    <rect x="34" y="30" width="44" height="30" rx="5" fill="#0f172a"/>
+    <text x="56" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">25</text>
+    <text x="90" y="47" font-size="19" font-weight="700" fill="#0f172a">等高线剖面练习 × 标准剖面网格 × 气温降水柱折图 3合1 答题纸</text>
+    <text x="90" y="65" font-size="11.5" fill="#475569">可直接剪裁或整页打印练习手绘地形剖面图与气候统计图</text>
+    <text x="800" y="50" font-size="12.5" fill="#334155">班级：___________   姓名：___________   日期：______</text>
+  </g>
+
+  <!-- Main Map / Diagram Viewport -->
+  
+  <!-- Left Top: Blank Topographic Contour Map for Practice -->
+  <g transform="translate(55, 92)">
+    <text x="255" y="18" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">① 等高线地形判读与剖面切线练习图（等高距 100m）</text>
+    <rect x="20" y="30" width="490" height="315" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+    <!-- Left peak (500m) + Saddle + Right peak (400m) + Cliff + Valley -->
+    <ellipse cx="165" cy="185" rx="115" ry="92" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+    <ellipse cx="165" cy="185" rx="82" ry="64" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+    <ellipse cx="165" cy="185" rx="50" ry="38" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+    <ellipse cx="165" cy="185" rx="22" ry="16" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+    <ellipse cx="380" cy="185" rx="95" ry="80" fill="none" stroke="#0f172a" stroke-width="1.0"/>
+    <ellipse cx="380" cy="185" rx="60" ry="48" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+    <ellipse cx="380" cy="185" rx="26" ry="20" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="35" y1="185" x2="495" y2="185" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="8 4"/>
+    <text x="40" y="177" font-size="13" font-weight="700">A</text>
+    <text x="482" y="177" font-size="13" font-weight="700">B</text>
+    <text x="165" y="189" text-anchor="middle" font-size="10">▲ 540</text>
+    <text x="380" y="189" text-anchor="middle" font-size="10">▲ 430</text>
+    <text x="275" y="177" text-anchor="middle" font-size="10.5" fill="#475569">鞍部</text>
+    <text x="58" y="330" font-size="11" fill="#475569">比例尺 1:50,000 · 请在下方网格手绘沿 A→B 线的地形剖面图并判断能否通视</text>
+  </g>
+
+  <!-- Left Bottom: Elevation Cross-Section Grid -->
+  <g>
+    <text x="320" y="472" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">② 地形剖面图标准坐标网格（A ──────── B）</text>
+    <rect x="90" y="485" width="460" height="220" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="90" y1="485" x2="550" y2="485" stroke="#334155" stroke-width="1.0"/><text x="82" y="489" text-anchor="end" font-size="10.5">600m</text><line x1="90" y1="507" x2="550" y2="507" stroke="#cbd5e1" stroke-width="0.6"/><line x1="90" y1="529" x2="550" y2="529" stroke="#334155" stroke-width="1.0"/><text x="82" y="533" text-anchor="end" font-size="10.5">500m</text><line x1="90" y1="551" x2="550" y2="551" stroke="#cbd5e1" stroke-width="0.6"/><line x1="90" y1="573" x2="550" y2="573" stroke="#334155" stroke-width="1.0"/><text x="82" y="577" text-anchor="end" font-size="10.5">400m</text><line x1="90" y1="595" x2="550" y2="595" stroke="#cbd5e1" stroke-width="0.6"/><line x1="90" y1="617" x2="550" y2="617" stroke="#334155" stroke-width="1.0"/><text x="82" y="621" text-anchor="end" font-size="10.5">300m</text><line x1="90" y1="639" x2="550" y2="639" stroke="#cbd5e1" stroke-width="0.6"/><line x1="90" y1="661" x2="550" y2="661" stroke="#334155" stroke-width="1.0"/><text x="82" y="665" text-anchor="end" font-size="10.5">200m</text><line x1="90" y1="683" x2="550" y2="683" stroke="#cbd5e1" stroke-width="0.6"/><line x1="90" y1="705" x2="550" y2="705" stroke="#334155" stroke-width="1.0"/><text x="82" y="709" text-anchor="end" font-size="10.5">100m</text><line x1="90.0" y1="485" x2="90.0" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="128.3" y1="485" x2="128.3" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="166.7" y1="485" x2="166.7" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="205.0" y1="485" x2="205.0" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="243.3" y1="485" x2="243.3" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="281.7" y1="485" x2="281.7" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="320.0" y1="485" x2="320.0" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="358.3" y1="485" x2="358.3" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="396.7" y1="485" x2="396.7" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="435.0" y1="485" x2="435.0" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="473.3" y1="485" x2="473.3" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="511.7" y1="485" x2="511.7" y2="705" stroke="#cbd5e1" stroke-width="0.6"/><line x1="550.0" y1="485" x2="550.0" y2="705" stroke="#cbd5e1" stroke-width="0.6"/>
+    <text x="90" y="724" font-size="12" font-weight="700">A</text>
+    <text x="544" y="724" font-size="12" font-weight="700">B</text>
+  </g>
+
+  <!-- Right: Blank 12-Month Climograph Sheet -->
+  <g>
+    <text x="890" y="112" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0f172a">③ 12个月气温曲线与降水量柱状图空白答题纸</text>
+    <text x="890" y="132" text-anchor="middle" font-size="11" fill="#475569">气候类型名称：________________　　半球：北 / 南　　代表城市：__________</text>
+    <rect x="680" y="145" width="420" height="480" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+    <line x1="680" y1="145" x2="1100" y2="145" stroke="#334155" stroke-width="1.0"/><text x="672" y="149" text-anchor="end" font-size="10.5">40°C</text><text x="1108" y="149" font-size="10.5">500mm</text><line x1="680" y1="193" x2="1100" y2="193" stroke="#cbd5e1" stroke-width="0.6"/><line x1="680" y1="241" x2="1100" y2="241" stroke="#334155" stroke-width="1.0"/><text x="672" y="245" text-anchor="end" font-size="10.5">28°C</text><text x="1108" y="245" font-size="10.5">400mm</text><line x1="680" y1="289" x2="1100" y2="289" stroke="#cbd5e1" stroke-width="0.6"/><line x1="680" y1="337" x2="1100" y2="337" stroke="#334155" stroke-width="1.0"/><text x="672" y="341" text-anchor="end" font-size="10.5">16°C</text><text x="1108" y="341" font-size="10.5">300mm</text><line x1="680" y1="385" x2="1100" y2="385" stroke="#cbd5e1" stroke-width="0.6"/><line x1="680" y1="433" x2="1100" y2="433" stroke="#334155" stroke-width="1.0"/><text x="672" y="437" text-anchor="end" font-size="10.5">4°C</text><text x="1108" y="437" font-size="10.5">200mm</text><line x1="680" y1="481" x2="1100" y2="481" stroke="#cbd5e1" stroke-width="0.6"/><line x1="680" y1="529" x2="1100" y2="529" stroke="#334155" stroke-width="1.0"/><text x="672" y="533" text-anchor="end" font-size="10.5">-8°C</text><text x="1108" y="533" font-size="10.5">100mm</text><line x1="680" y1="577" x2="1100" y2="577" stroke="#cbd5e1" stroke-width="0.6"/><line x1="680" y1="625" x2="1100" y2="625" stroke="#334155" stroke-width="1.0"/><text x="672" y="629" text-anchor="end" font-size="10.5">-20°C</text><text x="1108" y="629" font-size="10.5">0mm</text><line x1="680.0" y1="145" x2="680.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="697.5" y="644" text-anchor="middle" font-size="11">1月</text><line x1="715.0" y1="145" x2="715.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="732.5" y="644" text-anchor="middle" font-size="11">2月</text><line x1="750.0" y1="145" x2="750.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="767.5" y="644" text-anchor="middle" font-size="11">3月</text><line x1="785.0" y1="145" x2="785.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="802.5" y="644" text-anchor="middle" font-size="11">4月</text><line x1="820.0" y1="145" x2="820.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="837.5" y="644" text-anchor="middle" font-size="11">5月</text><line x1="855.0" y1="145" x2="855.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="872.5" y="644" text-anchor="middle" font-size="11">6月</text><line x1="890.0" y1="145" x2="890.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="907.5" y="644" text-anchor="middle" font-size="11">7月</text><line x1="925.0" y1="145" x2="925.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="942.5" y="644" text-anchor="middle" font-size="11">8月</text><line x1="960.0" y1="145" x2="960.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="977.5" y="644" text-anchor="middle" font-size="11">9月</text><line x1="995.0" y1="145" x2="995.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="1012.5" y="644" text-anchor="middle" font-size="11">10月</text><line x1="1030.0" y1="145" x2="1030.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="1047.5" y="644" text-anchor="middle" font-size="11">11月</text><line x1="1065.0" y1="145" x2="1065.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/><text x="1082.5" y="644" text-anchor="middle" font-size="11">12月</text><line x1="1100.0" y1="145" x2="1100.0" y2="625" stroke="#cbd5e1" stroke-width="0.7"/>
+    <text x="680" y="676" font-size="11.5" fill="#334155">判读依据：① 以温定带（最冷月 ___°C）：___________________________</text>
+    <text x="680" y="700" font-size="11.5" fill="#334155">② 以水定型（雨型与年降水）：_____________________________________</text>
+    <text x="680" y="724" font-size="11.5" fill="#334155">③ 成因与对应陆地自然带：_________________________________________</text>
+  </g>
+
+  <!-- Bottom Student Fill-in Checklist -->
+  <g class="print-footer">
+    <line x1="20" y1="772" x2="1180" y2="772" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="38" y="790" font-size="11" font-weight="700" fill="#64748b" opacity="0">填图任务</text>
+    <text x="38" y="796" font-size="13" fill="#1e293b">□ 在图①判读山顶、鞍部、山脊、山谷、陡崖并计算 AB 相对高差</text><text x="603" y="796" font-size="13" fill="#1e293b">□ 在图②精确投影描点画出 A→B 地形剖面曲线并做通视判读</text><text x="38" y="820" font-size="13" fill="#1e293b">□ 在图③自选1种典型气候（如罗马/开普敦/孟买）手绘温降柱折图</text><text x="603" y="820" font-size="13" fill="#1e293b">□ 填写“以温定带 → 以水定型”三步判读结论</text>
+    <text x="1164" y="822" text-anchor="end" font-size="10.5" fill="#64748b">GeoLab 高中地理白底打印素材包 · 纯白省墨矢量线稿</text>
+  </g>
+</svg>

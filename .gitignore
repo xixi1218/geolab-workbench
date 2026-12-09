@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+outputs/
+data/users/*.json
+data/exam_sims.json

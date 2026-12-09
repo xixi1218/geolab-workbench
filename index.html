@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoLab · 高中地理全息可视化工作台（3D机理 × 真底图GIS × 可扩展平台）</title>
+  <link rel="stylesheet" href="./vendor/leaflet.css" />
+  <link rel="stylesheet" href="./css/styles.css?v=20261128" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <!-- Left Navigation Rail -->
+    <aside class="nav-rail">
+      <div class="brand-header">
+        <div class="brand-title">
+          <div class="brand-logo">🌏</div>
+          <span>GeoLab 地理工作台</span>
+        </div>
+        <div class="brand-sub">真底图等比例 GIS · 3D 动态机理 · 个人笔记与沙盘融合平台</div>
+      </div>
+
+      <div id="nav-user-card" class="nav-user-card"></div>
+
+      <div id="nav-list" class="nav-scroll"></div>
+
+      <div class="nav-footer">
+        <button id="nav-open-nlm-bridge" class="nav-cta" style="border-style:solid;border-color:rgba(167,139,250,0.55);background:rgba(139,92,246,0.16);color:#ede9fe">🔗 NotebookLM & Studio 联动桥</button>
+        <button id="nav-open-studio" class="nav-cta">➕ 投喂新地理知识点 / 导入模块</button>
+      </div>
+    </aside>
+
+    <!-- Center Interactive Visualization Stage -->
+    <main class="stage-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="topbar-title" class="topbar-title">GeoLab 地理全息可视化工作台</h1>
+          <span id="topbar-pill" class="topbar-pill">加载中...</span>
+        </div>
+        <div class="topbar-actions">
+          <button id="btn-share-3d" class="btn" style="display:none;border-color:rgba(16,185,129,0.55);color:#059669" title="把当前 3D 模型或全套 3D 导出为免外网单文件 HTML，微信/U盘发给别人双击就能看！">📤 分享3D</button>
+          <button id="btn-pin-note-mode" class="btn" title="开启后直接点击 3D 模型表面或地图任意位置打笔记钉">📍 定点打笔记</button>
+          <button id="btn-fav-now" class="btn" title="收藏当前模块与 3D/地图视角快照">⭐ 收藏</button>
+          <button id="btn-account-pill" class="btn" title="登录或切换个人学习账户">👤 登录</button>
+          <button id="btn-inspector" class="btn">🎛️ 隐藏台</button>
+          <button id="btn-theme" class="btn">🌙 暗夜</button>
+        </div>
+      </header>
+
+      <div class="stage-wrap">
+        <div id="stage-host" class="stage-canvas-host"></div>
+        <div id="stage-hud" class="stage-hud"></div>
+      </div>
+    </main>
+
+    <!-- Right Interactive Inspector & Exam Causal Chain Drawer -->
+    <aside class="inspector">
+      <div id="live-customizer-dock" class="live-customizer-dock"></div>
+      <div id="inspector-scroll" class="inspector-scroll"></div>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- Local Vendored Libraries (Zero CDN failure risk!) -->
+  <script src="./vendor/leaflet.js"></script>
+  <script src="./vendor/topojson-client.min.js"></script>
+  <script src="./vendor/three.min.js"></script>
+  <script src="./vendor/OrbitControls.js"></script>
+
+  <!-- Core Platform Runtime, Personal Account Store & Beidou Cartographic Database -->
+  <script src="./js/user-store.js?v=share3d"></script>
+  <script src="./js/core.js?v=20261128"></script>
+  <script src="./js/nlm-bridge.js?v=share3d"></script>
+  <script src="./js/data/beidou-atlas-data.js"></script>
+  <script src="./js/data/blank-map-engine.js"></script>
+  <script src="./js/data/dynamic-sim-engine.js"></script>
+
+  <!-- Personal Workspace, Unseen-Exam Dynamic Simulator, GeoFlight Games & Studio Sandbox Fusion -->
+  <script src="./js/modules/my-workspace.js"></script>
+  <script src="./js/modules/exam-sim-studio.js"></script>
+  <script src="./js/modules/classic-ludo-atlas.js"></script>
+  <script src="./js/modules/geo-flight-game.js"></script>
+  <script src="./js/modules/exam-sandbox-hub.js"></script>
+
+  <!-- Flagship Built-in Geography Visualization & PEP Compulsory-1 3D Modules -->
+  <script src="./js/modules/gis-overlay-map.js"></script>
+  <script src="./js/modules/world-geography-studio.js"></script>
+  <script src="./js/modules/blank-atlas-studio.js"></script>
+  <script src="./js/modules/tide-water-3d.js?v=20261128"></script>
+  <script src="./js/modules/earth-sphere-atmo-3d.js?v=20261128"></script>
+  <script src="./js/modules/landforms-pack-3d.js?v=20261128"></script>
+  <script src="./js/modules/natural-disasters-3d.js?v=20261128"></script>
+  <script src="./js/modules/earth-motion-3d.js?v=20261128"></script>
+  <script src="./js/modules/tectonics-3d.js?v=20261128"></script>
+  <script src="./js/modules/soil-profile-3d.js?v=20261128"></script>
+  <script src="./js/modules/atmosphere-ocean-3d.js?v=20261128"></script>
+  <script src="./js/modules/biomes-river-3d.js?v=20261128"></script>
+
+  <!-- Module 7: Universal "Drop Any Geography Topic -> Instant Visualize" Studio -->
+  <script src="./js/modules/knowledge-studio.js"></script>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      window.GeoLab.initShell();
+    });
+  </script>
+</body>
+</html>

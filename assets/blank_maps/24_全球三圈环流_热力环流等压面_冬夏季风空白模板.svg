@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif">
+  <rect width="1200" height="850" fill="#ffffff"/>
+  <!-- Outer Print Frame -->
+  <rect x="20" y="18" width="1160" height="814" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" rx="4"/>
+
+  <!-- Top Exam Header -->
+  <g class="print-header">
+    <line x1="20" y1="74" x2="1180" y2="74" stroke="#0f172a" stroke-width="1.2"/>
+    <rect x="34" y="30" width="44" height="30" rx="5" fill="#0f172a"/>
+    <text x="56" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">24</text>
+    <text x="90" y="47" font-size="19" font-weight="700" fill="#0f172a">三圈环流七带六风 × 热力环流等压面 × 冬夏季风 3合1 空白模板</text>
+    <text x="90" y="65" font-size="11.5" fill="#475569">专供反复手绘大气环流箭头的无底色省墨默写纸</text>
+    <text x="800" y="50" font-size="12.5" fill="#334155">班级：___________   姓名：___________   日期：______</text>
+  </g>
+
+  <!-- Main Map / Diagram Viewport -->
+  
+  <!-- Left: Global 3-Cell Circulation Blank Globe -->
+  <g transform="translate(65, 100)">
+    <text x="230" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">① 全球三圈环流与七气压带六风带空白填绘</text>
+    <circle cx="230" cy="345" r="245" fill="#ffffff" stroke="#0f172a" stroke-width="2.0"/>
+    <!-- Latitude lines: 0, ±30, ±60 -->
+    <line x1="-15" y1="345" x2="475" y2="345" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="18" y1="222" x2="442" y2="222" stroke="#334155" stroke-width="1.1" stroke-dasharray="6 4"/>
+    <line x1="18" y1="468" x2="442" y2="468" stroke="#334155" stroke-width="1.1" stroke-dasharray="6 4"/>
+    <line x1="108" y1="133" x2="352" y2="133" stroke="#334155" stroke-width="1.1" stroke-dasharray="6 4"/>
+    <line x1="108" y1="557" x2="352" y2="557" stroke="#334155" stroke-width="1.1" stroke-dasharray="6 4"/>
+    <text x="482" y="349" font-size="12" font-weight="700">0°</text>
+    <text x="450" y="226" font-size="11.5" font-weight="700">30°N</text>
+    <text x="450" y="472" font-size="11.5" font-weight="700">30°S</text>
+    <text x="360" y="137" font-size="11.5" font-weight="700">60°N</text>
+    <text x="360" y="561" font-size="11.5" font-weight="700">60°S</text>
+    <text x="230" y="90" text-anchor="middle" font-size="12" font-weight="700">90°N</text>
+    <text x="230" y="610" text-anchor="middle" font-size="12" font-weight="700">90°S</text>
+    <text x="230" y="638" text-anchor="middle" font-size="11.5" fill="#475569">任务：在球面画六风带偏转箭头，在右侧弧外画低纬/中纬/高纬三圈垂直环流箭头</text>
+  </g>
+
+  <!-- Right Top: Thermal Circulation & Isobars Blank -->
+  <g transform="translate(640, 100)">
+    <text x="250" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">② 热力环流与等压面弯曲默写框</text>
+    <rect x="10" y="40" width="480" height="240" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="10" y1="230" x2="490" y2="230" stroke="#0f172a" stroke-width="1.6"/>
+    <line x1="30" y1="88" x2="470" y2="88" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="30" y1="205" x2="470" y2="205" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="130" y="258" text-anchor="middle" font-size="13" font-weight="700">A地（受热 / 冷却）</text>
+    <text x="370" y="258" text-anchor="middle" font-size="13" font-weight="700">B地（受热 / 冷却）</text>
+    <text x="25" y="78" font-size="10.5" fill="#64748b">高空等压面参考线</text>
+    <text x="25" y="196" font-size="10.5" fill="#64748b">近地面等压面参考线</text>
+  </g>
+
+  <!-- Right Bottom: Jan vs Jul Monsoon Comparison Box -->
+  <g transform="translate(640, 410)">
+    <text x="250" y="20" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">③ 1月 vs 7月 亚欧气压中心与季风对比表</text>
+    <rect x="10" y="38" width="480" height="295" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="10" y1="84" x2="490" y2="84" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="10" y1="154" x2="490" y2="154" stroke="#64748b" stroke-width="0.9"/>
+    <line x1="10" y1="224" x2="490" y2="224" stroke="#64748b" stroke-width="0.9"/>
+    <line x1="10" y1="280" x2="490" y2="280" stroke="#64748b" stroke-width="0.9"/>
+    <line x1="125" y1="38" x2="125" y2="333" stroke="#0f172a" stroke-width="1.2"/>
+    <line x1="308" y1="38" x2="308" y2="333" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="68" y="66" text-anchor="middle" font-size="12.5" font-weight="700">比较项</text>
+    <text x="216" y="66" text-anchor="middle" font-size="12.5" font-weight="700">1 月（北冬）</text>
+    <text x="400" y="66" text-anchor="middle" font-size="12.5" font-weight="700">7 月（北夏）</text>
+    <text x="68" y="124" text-anchor="middle" font-size="12">亚欧/太平洋气压</text>
+    <text x="68" y="194" text-anchor="middle" font-size="12">东亚风向与成因</text>
+    <text x="68" y="256" text-anchor="middle" font-size="12">南亚风向与成因</text>
+    <text x="68" y="311" text-anchor="middle" font-size="12">北印度洋洋流</text>
+  </g>
+
+  <!-- Bottom Student Fill-in Checklist -->
+  <g class="print-footer">
+    <line x1="20" y1="772" x2="1180" y2="772" stroke="#0f172a" stroke-width="1.2"/>
+    <text x="38" y="790" font-size="11" font-weight="700" fill="#64748b" opacity="0">填图任务</text>
+    <text x="38" y="796" font-size="13" fill="#1e293b">□ 在图①标出七大气压带（标注高/低压及热力/动力成因）与六风带</text><text x="603" y="796" font-size="13" fill="#1e293b">□ 在图②画出海陆风/城市热岛环流箭头及“高压上凸低压下凹”等压面</text><text x="38" y="820" font-size="13" fill="#1e293b">□ 在图③默写 1月亚洲高压(1036hPa)/7月印度低压(996hPa)及风向成因</text><text x="603" y="820" font-size="13" fill="#1e293b">□ 默写北印度洋“冬逆夏顺”季风洋流规律</text>
+    <text x="1164" y="822" text-anchor="end" font-size="10.5" fill="#64748b">GeoLab 高中地理白底打印素材包 · 纯白省墨矢量线稿</text>
+  </g>
+</svg>
